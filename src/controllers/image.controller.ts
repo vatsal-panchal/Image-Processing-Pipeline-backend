@@ -53,7 +53,7 @@ export class ImageController {
     }
   }
 
-  async deleteImage(req: Request, res: Response, next: NextFunction): Promise<void> {
+  async deleteImage(req: Request, res: Response, next: NextFunction): Promise<void> {   // hahahahaah
     try {
       const { id } = req.params;
       await imageService.deleteImage(id);
